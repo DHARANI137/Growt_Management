@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "name": "divineflow-temple-management",
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "installCommand": "npm install",
+  "devCommand": "npm run dev",
+  "regions": ["iad1"],
+  "functions": {
+    "src/app/api/**/*.ts": {
+      "runtime": "@vercel/node"
+    }
+  },
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/api/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET, POST, PUT, DELETE, OPTIONS" },
+        { "key": "Access-Control-Allow-Headers", "value": "Content-Type, Authorization" }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/authority",
+      "destination": "/authority"
+    },
+    {
+      "source": "/pilgrim",
+      "destination": "/pilgrim"
+    },
+    {
+      "source": "/queue",
+      "destination": "/queue"
+    },
+    {
+      "source": "/lost-and-found",
+      "destination": "/lost-and-found"
+    }
+  ],
+  "cleanUrls": true,
+  "trailingSlash": false
+}

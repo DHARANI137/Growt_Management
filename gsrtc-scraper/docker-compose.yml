@@ -1,0 +1,83 @@
+version: '3.8'
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: gsrtc_scraper
+      POSTGRES_USER: gsrtc_user
+      POSTGRES_PASSWORD: gsrtc_pass
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./sql/init.sql:/docker-entrypoint-initdb.d/init.sql
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gsrtc_user -d gsrtc_scraper"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Redis for caching and task queue
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # GSRTC Scraper API
+  api:
+    build: .
+    depends_on:
+      - postgres
+      - redis
+    environment:
+      - DATABASE_URL=postgresql://gsrtc_user:gsrtc_pass@postgres:5432/gsrtc_scraper
+      - REDIS_URL=redis://redis:6379/0
+      - API_HOST=0.0.0.0
+      - API_PORT=8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./logs:/app/logs
+      - ./samples:/app/samples
+    restart: unless-stopped
+
+  # Celery Worker for background scraping
+  worker:
+    build: .
+    command: celery -A scraper.tasks worker --loglevel=info
+    depends_on:
+      - postgres
+      - redis
+    environment:
+      - DATABASE_URL=postgresql://gsrtc_user:gsrtc_pass@postgres:5432/gsrtc_scraper
+      - REDIS_URL=redis://redis:6379/0
+    volumes:
+      - ./logs:/app/logs
+      - ./samples:/app/samples
+    restart: unless-stopped
+
+  # Celery Beat for scheduling
+  scheduler:
+    build: .
+    command: celery -A scraper.tasks beat --loglevel=info
+    depends_on:
+      - postgres
+      - redis
+    environment:
+      - DATABASE_URL=postgresql://gsrtc_user:gsrtc_pass@postgres:5432/gsrtc_scraper
+      - REDIS_URL=redis://redis:6379/0
+    volumes:
+      - ./logs:/app/logs
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+  redis_data:

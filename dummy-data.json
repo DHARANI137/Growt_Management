@@ -1,0 +1,71 @@
+{
+  "users": [
+    { "id": "auth_user_01", "email": "authority1@divineflow.com", "role": "authority" },
+    { "id": "pilgrim_user_01", "email": "pilgrim1@example.com", "role": "pilgrim" }
+  ],
+  "alerts": [
+    { "id": "alert01", "type": "Medical", "message": "Medical assistance required near Gate 3.", "timestamp": "2024-05-21T10:00:00Z", "severity": "high", "status": "active" },
+    { "id": "alert02", "type": "Emergency", "message": "Unattended bag found near main sanctum.", "timestamp": "2024-05-21T11:30:00Z", "severity": "medium", "status": "active" }
+  ],
+  "heatpoints": [
+    { "id": "hp_s_01", "templeId": "somnath", "lat": 20.8880, "lng": 70.4012, "intensity": 0.95, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_02", "templeId": "somnath", "lat": 20.8878, "lng": 70.4015, "intensity": 0.8, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_03", "templeId": "somnath", "lat": 20.8882, "lng": 70.4010, "intensity": 0.7, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_04", "templeId": "somnath", "lat": 20.8885, "lng": 70.4005, "intensity": 0.5, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_05", "templeId": "somnath", "lat": 20.8875, "lng": 70.4020, "intensity": 0.4, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_06", "templeId": "somnath", "lat": 20.8881, "lng": 70.4013, "intensity": 0.9, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_07", "templeId": "somnath", "lat": 20.8879, "lng": 70.4016, "intensity": 0.85, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_08", "templeId": "somnath", "lat": 20.8883, "lng": 70.4009, "intensity": 0.75, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_09", "templeId": "somnath", "lat": 20.8886, "lng": 70.4004, "intensity": 0.55, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_10", "templeId": "somnath", "lat": 20.8876, "lng": 70.4021, "intensity": 0.45, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_11", "templeId": "somnath", "lat": 20.8880, "lng": 70.4011, "intensity": 1.0, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_12", "templeId": "somnath", "lat": 20.8877, "lng": 70.4014, "intensity": 0.7, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_13", "templeId": "somnath", "lat": 20.8881, "lng": 70.4008, "intensity": 0.6, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_14", "templeId": "somnath", "lat": 20.8884, "lng": 70.4006, "intensity": 0.6, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_15", "templeId": "somnath", "lat": 20.8874, "lng": 70.4019, "intensity": 0.3, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_16", "templeId": "somnath", "lat": 20.8882, "lng": 70.4014, "intensity": 0.8, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_17", "templeId": "somnath", "lat": 20.8879, "lng": 70.4018, "intensity": 0.6, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_18", "templeId": "somnath", "lat": 20.8884, "lng": 70.4011, "intensity": 0.9, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_19", "templeId": "somnath", "lat": 20.8887, "lng": 70.4008, "intensity": 0.4, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_s_20", "templeId": "somnath", "lat": 20.8873, "lng": 70.4022, "intensity": 0.2, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_d_01", "templeId": "dwarka", "lat": 22.2442, "lng": 68.9685, "intensity": 0.9, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_d_02", "templeId": "dwarka", "lat": 22.2440, "lng": 68.9688, "intensity": 0.7, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_d_03", "templeId": "dwarka", "lat": 22.2445, "lng": 68.9682, "intensity": 0.8, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_d_04", "templeId": "dwarka", "lat": 22.2438, "lng": 68.9690, "intensity": 0.6, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_d_05", "templeId": "dwarka", "lat": 22.2448, "lng": 68.9680, "intensity": 0.5, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_a_01", "templeId": "ambaji", "lat": 24.3319, "lng": 72.8506, "intensity": 0.85, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_a_02", "templeId": "ambaji", "lat": 24.3317, "lng": 72.8509, "intensity": 0.75, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_a_03", "templeId": "ambaji", "lat": 24.3322, "lng": 72.8503, "intensity": 0.95, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_a_04", "templeId": "ambaji", "lat": 24.3315, "lng": 72.8511, "intensity": 0.65, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_a_05", "templeId": "ambaji", "lat": 24.3325, "lng": 72.8500, "intensity": 0.55, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_p_01", "templeId": "pavagadh", "lat": 22.4660, "lng": 73.5333, "intensity": 0.8, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_p_02", "templeId": "pavagadh", "lat": 22.4658, "lng": 73.5336, "intensity": 0.7, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_p_03", "templeId": "pavagadh", "lat": 22.4663, "lng": 73.5330, "intensity": 0.9, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_p_04", "templeId": "pavagadh", "lat": 22.4655, "lng": 73.5338, "intensity": 0.6, "timestamp": "2024-05-21T12:00:00Z" },
+    { "id": "hp_p_05", "templeId": "pavagadh", "lat": 22.4665, "lng": 73.5328, "intensity": 0.5, "timestamp": "2024-05-21T12:00:00Z" }
+  ],
+  "parking_slots": [
+    { "id": "A01", "occupied": true, "vehicleId": "TS09AB1234", "timestamp": "2024-05-21T09:00:00Z" },
+    { "id": "A02", "occupied": false, "vehicleId": null, "timestamp": null },
+    { "id": "B01", "occupied": true, "vehicleId": "AP28CD5678", "timestamp": "2024-05-21T09:15:00Z" }
+  ],
+  "tickets": [
+    { "id": "tkt01", "userId": "pilgrim_user_01", "type": "dharshan", "slot": "2024-05-22T10:00:00Z", "count": 2, "qrCode": "DF-TKT01-PILGRIM01", "status": "booked" },
+    { "id": "tkt02", "userId": "pilgrim_user_02", "type": "general", "slot": "2024-05-22T11:00:00Z", "count": 4, "qrCode": "DF-TKT02-PILGRIM02", "status": "booked" }
+  ],
+  "metrics": [
+    { "id": "current_counts", "pilgrim_count": 4582, "timestamp": "2024-05-21T12:05:00Z" }
+  ],
+  "sos_requests": [
+    { "id": "sos01", "userId": "pilgrim_user_03", "lat": 13.6289, "lng": 79.4193, "message": "Elderly person fainted.", "timestamp": "2024-05-21T12:10:00Z", "status": "pending" },
+    { "id": "sos02", "userId": "pilgrim_user_04", "lat": 13.6291, "lng": 79.4196, "message": "Child lost.", "timestamp": "2024-05-21T12:15:00Z", "status": "pending" }
+  ],
+  "crowd_predictions": [
+    { "id": "cp01", "time_slot": "09:00-10:00", "predicted_count": 750, "confidence": 0.85, "timestamp": "2024-05-22T09:00:00Z" },
+    { "id": "cp02", "time_slot": "10:00-11:00", "predicted_count": 1200, "confidence": 0.78, "timestamp": "2024-05-22T10:00:00Z" },
+    { "id": "cp03", "time_slot": "11:00-12:00", "predicted_count": 950, "confidence": 0.88, "timestamp": "2024-05-22T11:00:00Z" },
+    { "id": "cp04", "time_slot": "12:00-13:00", "predicted_count": 600, "confidence": 0.9, "timestamp": "2024-05-22T12:00:00Z" },
+    { "id": "cp05", "time_slot": "13:00-14:00", "predicted_count": 400, "confidence": 0.92, "timestamp": "2024-05-22T13:00:00Z" },
+    { "id": "cp06", "time_slot": "16:00-17:00", "predicted_count": 1500, "confidence": 0.81, "timestamp": "2024-05-22T16:00:00Z" }
+  ]
+}

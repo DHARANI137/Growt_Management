@@ -1,0 +1,194 @@
+[
+  {
+    "provider": "GSRTC",
+    "route_id": "gsrtc-veraval-somnath-shuttle-001",
+    "service_no": "GJ-SH-01",
+    "from_stop": "Veraval",
+    "to_stop": "Somnath Temple",
+    "departure_time": "2025-10-07T05:45:00+05:30",
+    "arrival_time": "2025-10-07T05:55:00+05:30",
+    "duration_minutes": 10,
+    "stops": [
+      {"stop_name":"Veraval Bus Stand","scheduled_time":"2025-10-07T05:45:00+05:30"},
+      {"stop_name":"Somnath Temple","scheduled_time":"2025-10-07T05:55:00+05:30"}
+    ],
+    "fare": {"amount": 15, "currency": "INR"},
+    "seat_availability": "available",
+    "bus_type": "TEMPLE_SHUTTLE",
+    "booking_url": "https://gsrtc.in/booking",
+    "last_scraped": "2025-10-07T06:00:00+05:30"
+  },
+  {
+    "provider": "GSRTC",
+    "route_id": "gsrtc-ahmedabad-somnath-express-001",
+    "service_no": "GJ-1234",
+    "from_stop": "Ahmedabad",
+    "to_stop": "Somnath Temple",
+    "departure_time": "2025-10-07T06:00:00+05:30",
+    "arrival_time": "2025-10-07T14:30:00+05:30",
+    "duration_minutes": 510,
+    "stops": [
+      {"stop_name":"Ahmedabad Central","scheduled_time":"2025-10-07T06:00:00+05:30"},
+      {"stop_name":"Rajkot","scheduled_time":"2025-10-07T10:30:00+05:30"},
+      {"stop_name":"Junagadh","scheduled_time":"2025-10-07T13:15:00+05:30"},
+      {"stop_name":"Veraval","scheduled_time":"2025-10-07T14:20:00+05:30"},
+      {"stop_name":"Somnath Temple","scheduled_time":"2025-10-07T14:30:00+05:30"}
+    ],
+    "fare": {"amount": 450, "currency": "INR"},
+    "seat_availability": "few_seats",
+    "bus_type": "VOLVO_AC_SLEEPER",
+    "booking_url": "https://gsrtc.in/booking",
+    "last_scraped": "2025-10-07T07:00:00+05:30"
+  },
+  {
+    "provider": "GSRTC",
+    "route_id": "gsrtc-rajkot-somnath-express-001",
+    "service_no": "GJ-2345",
+    "from_stop": "Rajkot",
+    "to_stop": "Somnath Temple",
+    "departure_time": "2025-10-07T08:30:00+05:30",
+    "arrival_time": "2025-10-07T12:45:00+05:30",
+    "duration_minutes": 255,
+    "stops": [
+      {"stop_name":"Rajkot ST Depot","scheduled_time":"2025-10-07T08:30:00+05:30"},
+      {"stop_name":"Gondal","scheduled_time":"2025-10-07T09:15:00+05:30"},
+      {"stop_name":"Jetpur","scheduled_time":"2025-10-07T10:00:00+05:30"},
+      {"stop_name":"Junagadh","scheduled_time":"2025-10-07T11:30:00+05:30"},
+      {"stop_name":"Veraval","scheduled_time":"2025-10-07T12:35:00+05:30"},
+      {"stop_name":"Somnath Temple","scheduled_time":"2025-10-07T12:45:00+05:30"}
+    ],
+    "fare": {"amount": 280, "currency": "INR"},
+    "seat_availability": "available",
+    "bus_type": "AC_SEATER",
+    "booking_url": "https://gsrtc.in/booking",
+    "last_scraped": "2025-10-07T07:10:00+05:30"
+  },
+  {
+    "provider": "GSRTC",
+    "route_id": "gsrtc-surat-somnath-direct-001",
+    "service_no": "GJ-3456",
+    "from_stop": "Surat",
+    "to_stop": "Somnath Temple",
+    "departure_time": "2025-10-07T09:15:00+05:30",
+    "arrival_time": "2025-10-07T15:30:00+05:30",
+    "duration_minutes": 375,
+    "stops": [
+      {"stop_name":"Surat Central Bus Stand","scheduled_time":"2025-10-07T09:15:00+05:30"},
+      {"stop_name":"Bharuch","scheduled_time":"2025-10-07T10:30:00+05:30"},
+      {"stop_name":"Vadodara","scheduled_time":"2025-10-07T11:45:00+05:30"},
+      {"stop_name":"Rajkot","scheduled_time":"2025-10-07T13:30:00+05:30"},
+      {"stop_name":"Junagadh","scheduled_time":"2025-10-07T14:45:00+05:30"},
+      {"stop_name":"Veraval","scheduled_time":"2025-10-07T15:20:00+05:30"},
+      {"stop_name":"Somnath Temple","scheduled_time":"2025-10-07T15:30:00+05:30"}
+    ],
+    "fare": {"amount": 380, "currency": "INR"},
+    "seat_availability": "available",
+    "bus_type": "EXPRESS_AC",
+    "booking_url": "https://gsrtc.in/booking",
+    "last_scraped": "2025-10-07T08:00:00+05:30"
+  },
+  {
+    "provider": "GSRTC",
+    "route_id": "gsrtc-vadodara-somnath-deluxe-001",
+    "service_no": "GJ-4420",
+    "from_stop": "Vadodara",
+    "to_stop": "Somnath Temple",
+    "departure_time": "2025-10-07T10:30:00+05:30",
+    "arrival_time": "2025-10-07T16:15:00+05:30",
+    "duration_minutes": 345,
+    "stops": [
+      {"stop_name":"Vadodara ST Depot","scheduled_time":"2025-10-07T10:30:00+05:30"},
+      {"stop_name":"Anand","scheduled_time":"2025-10-07T11:15:00+05:30"},
+      {"stop_name":"Rajkot","scheduled_time":"2025-10-07T13:45:00+05:30"},
+      {"stop_name":"Junagadh","scheduled_time":"2025-10-07T15:30:00+05:30"},
+      {"stop_name":"Veraval","scheduled_time":"2025-10-07T16:05:00+05:30"},
+      {"stop_name":"Somnath Temple","scheduled_time":"2025-10-07T16:15:00+05:30"}
+    ],
+    "fare": {"amount": 350, "currency": "INR"},
+    "seat_availability": "available",
+    "bus_type": "VOLVO_MULTI_AXLE",
+    "booking_url": "https://gsrtc.in/booking",
+    "last_scraped": "2025-10-07T09:00:00+05:30"
+  },
+  {
+    "provider": "GSRTC",
+    "route_id": "gsrtc-bhavnagar-somnath-rapid-001",
+    "service_no": "GJ-5590",
+    "from_stop": "Bhavnagar",
+    "to_stop": "Somnath",
+    "departure_time": "2025-10-07T05:45:00+05:30",
+    "arrival_time": "2025-10-07T05:55:00+05:30",
+    "duration_minutes": 10,
+    "stops": [
+      {"stop_name":"Veraval","scheduled_time":"2025-10-07T05:45:00+05:30"},
+      {"stop_name":"Somnath","scheduled_time":"2025-10-07T05:55:00+05:30"}
+    ],
+    "fare": {"amount": 20, "currency": "INR"},
+    "seat_availability": "available",
+    "bus_type": "NON_AC_SEATER",
+    "booking_url": "https://gsrtc.in/site/booking/",
+    "last_scraped": "2025-10-07T06:00:00+05:30"
+  },
+  {
+    "provider": "GSRTC",
+    "route_id": "gsrtc-rajkot-somnath-express-001",
+    "service_no": "GJ-4420",
+    "from_stop": "Rajkot",
+    "to_stop": "Somnath",
+    "departure_time": "2025-10-07T09:00:00+05:30",
+    "arrival_time": "2025-10-07T12:45:00+05:30",
+    "duration_minutes": 225,
+    "stops": [
+      {"stop_name":"Rajkot","scheduled_time":"2025-10-07T09:00:00+05:30"},
+      {"stop_name":"Junagadh","scheduled_time":"2025-10-07T10:45:00+05:30"},
+      {"stop_name":"Veraval","scheduled_time":"2025-10-07T12:15:00+05:30"},
+      {"stop_name":"Somnath","scheduled_time":"2025-10-07T12:45:00+05:30"}
+    ],
+    "fare": {"amount": 250, "currency": "INR"},
+    "seat_availability": "few",
+    "bus_type": "AC_SEATER",
+    "booking_url": "https://gsrtc.in/site/booking/",
+    "last_scraped": "2025-10-07T07:10:00+05:30"
+  },
+  {
+    "provider": "GSRTC",
+    "route_id": "gsrtc-porbandar-somnath-night-001",
+    "service_no": "GJ-7801",
+    "from_stop": "Porbandar",
+    "to_stop": "Somnath",
+    "departure_time": "2025-10-07T22:30:00+05:30",
+    "arrival_time": "2025-10-08T02:15:00+05:30",
+    "duration_minutes": 225,
+    "stops": [
+      {"stop_name":"Porbandar","scheduled_time":"2025-10-07T22:30:00+05:30"},
+      {"stop_name":"Veraval","scheduled_time":"2025-10-08T01:30:00+05:30"},
+      {"stop_name":"Somnath","scheduled_time":"2025-10-08T02:15:00+05:30"}
+    ],
+    "fare": {"amount": 300, "currency": "INR"},
+    "seat_availability": "available",
+    "bus_type": "SLEEPER",
+    "booking_url": "https://gsrtc.in/site/booking/",
+    "last_scraped": "2025-10-07T18:00:00+05:30"
+  },
+  {
+    "provider": "GSRTC",
+    "route_id": "gsrtc-bhavnagar-somnath-rapid-001",
+    "service_no": "GJ-5590",
+    "from_stop": "Bhavnagar",
+    "to_stop": "Somnath",
+    "departure_time": "2025-10-07T07:15:00+05:30",
+    "arrival_time": "2025-10-07T11:00:00+05:30",
+    "duration_minutes": 225,
+    "stops": [
+      {"stop_name":"Bhavnagar","scheduled_time":"2025-10-07T07:15:00+05:30"},
+      {"stop_name":"Dhola","scheduled_time":"2025-10-07T08:30:00+05:30"},
+      {"stop_name":"Veraval","scheduled_time":"2025-10-07T10:30:00+05:30"},
+      {"stop_name":"Somnath","scheduled_time":"2025-10-07T11:00:00+05:30"}
+    ],
+    "fare": {"amount": 220, "currency": "INR"},
+    "seat_availability": "sold_out",
+    "bus_type": "VOLVO_AC",
+    "booking_url": "https://gsrtc.in/site/booking/",
+    "last_scraped": "2025-10-07T07:00:00+05:30"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "temple-floorplan",
+      "description": "A floorplan of the Somnath temple.",
+      "imageUrl": "https://i.imgur.com/gY9J411.jpeg",
+      "imageHint": "floor plan"
+    },
+    {
+      "id": "simulated-camera-feed",
+      "description": "A simulated camera feed showing a crowd in a temple.",
+      "imageUrl": "https://images.unsplash.com/photo-1741003411496-69505db63e96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcm93ZCUyMHRlbXBsZXxlbnwwfHx8fDE3NTg3NzgxOTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crowd temple"
+    },
+    {
+      "id": "ai-heatmap",
+      "description": "An AI-generated heatmap of crowd density.",
+      "imageUrl": "https://images.unsplash.com/photo-1620063368269-7b6d40bc9374?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoZWF0bWFwJTIwZGVuc2l0eXxlbnwwfHx8fDE3NTg3NzgxOTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "heatmap density"
+    },
+    {
+      "id": "somnath-map",
+      "description": "A map of the Somnath temple grounds.",
+      "imageUrl": "/map(Somnath).jpeg",
+      "imageHint": "temple map"
+    }
+  ]
+}

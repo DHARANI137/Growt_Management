@@ -1,0 +1,42 @@
+# FastAPI Multilingual Chatbot Backend Requirements
+
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+
+# CORS and Middleware
+python-multipart==0.0.6
+
+# AI and NLP Services
+openai==1.3.0
+google-cloud-translate==3.12.1
+google-cloud-texttospeech==2.16.3
+
+# HTTP Client for Astrology API
+httpx==0.25.2
+aiohttp==3.9.0
+
+# Database and Caching
+redis==5.0.1
+python-redis==5.0.1
+
+# Language Processing
+langdetect==1.0.9
+googletrans==3.1.0a0
+
+# Audio Processing
+pydub==0.25.1
+speechrecognition==3.10.0
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+aiofiles==23.2.0
+
+# Development and Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+
+# Logging and Monitoring
+structlog==23.2.0
