@@ -3,7 +3,7 @@
 # Core Framework
 fastapi==0.104.1
 uvicorn[standard]==0.24.0
-pydantic==2.5.0
+pydantic==1.10.13
 
 # CORS and Middleware
 python-multipart==0.0.6
@@ -19,11 +19,9 @@ aiohttp==3.9.0
 
 # Database and Caching
 redis==5.0.1
-python-redis==5.0.1
 
 # Language Processing
 langdetect==1.0.9
-googletrans==3.1.0a0
 
 # Audio Processing
 pydub==0.25.1

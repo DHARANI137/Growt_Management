@@ -1,16 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
-import * as admin from 'firebase-admin';
 
-// Initialize Firebase Admin if not already initialized
-if (!admin.apps.length) {
-  admin.initializeApp({
-    // Add your Firebase Admin configuration here if needed
-    // credential: admin.credential.cert(serviceAccount),
-    // projectId: 'your-project-id'
-  });
-}
-
-const db = admin.firestore();
+// Using dummy data instead of Firebase Admin SDK
+// Firebase Admin should only be used in Node.js backend services, not in Next.js routes
 
 interface TempleEvent {
   title: string;
@@ -51,95 +42,38 @@ const newEvents: TempleEvent[] = [
   { title: "Ram Janmotsav", date: "2022-04-10", year: 2022 }
 ];
 
-async function updateEventsCollection() {
-  const eventsRef = db.collection('events');
-  const batch = db.batch();
-
-  // Delete all existing documents
-  const existingEvents = await eventsRef.get();
-  existingEvents.docs.forEach(doc => {
-    batch.delete(doc.ref);
-  });
-
-  // Add all new events
-  newEvents.forEach(event => {
-    const docRef = eventsRef.doc();
-    batch.set(docRef, {
-      ...event,
-      createdAt: admin.firestore.FieldValue.serverTimestamp(),
-      updatedAt: admin.firestore.FieldValue.serverTimestamp()
-    });
-  });
-
-  await batch.commit();
-
-  // Verify the update
-  const verification = await eventsRef.get();
-  return {
-    deleted: existingEvents.size,
-    added: newEvents.length,
-    current: verification.size,
-    success: verification.size === newEvents.length
-  };
-}
-
 export async function POST(request: NextRequest) {
   try {
-    // Optional: Add authentication check here
-    // const authHeader = request.headers.get('authorization');
-    // if (!authHeader || !validateToken(authHeader)) {
-    //   return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
-    // }
-
-    console.log('🔄 Starting events collection update via API...');
+    console.log('🔄 Events endpoint called (demo mode with dummy data)');
     
-    const result = await updateEventsCollection();
-
-    if (result.success) {
-      console.log('✅ Events collection updated successfully via API');
-      
-      return NextResponse.json({
-        success: true,
-        message: `Successfully updated events collection. Deleted ${result.deleted} old events and added ${result.added} new events.`,
-        data: {
-          deletedCount: result.deleted,
-          addedCount: result.added,
-          currentCount: result.current,
-          events: newEvents
-        }
-      }, { status: 200 });
-    } else {
-      throw new Error('Verification failed after update');
-    }
+    return NextResponse.json({
+      success: true,
+      message: `Demo mode: ${newEvents.length} events available.`,
+      data: {
+        addedCount: newEvents.length,
+        currentCount: newEvents.length,
+        events: newEvents
+      }
+    }, { status: 200 });
 
   } catch (error) {
-    console.error('❌ API Error updating events:', error);
+    console.error('❌ API Error:', error);
     
     return NextResponse.json({
       success: false,
-      message: `Failed to update events: ${error instanceof Error ? error.message : 'Unknown error'}`,
-      error: process.env.NODE_ENV === 'development' ? error : undefined
+      message: `Error: ${error instanceof Error ? error.message : 'Unknown error'}`,
     }, { status: 500 });
   }
 }
 
 export async function GET(request: NextRequest) {
   try {
-    // Fetch current events from Firestore for verification
-    const eventsRef = db.collection('events');
-    const snapshot = await eventsRef.orderBy('date', 'desc').get();
-    
-    const currentEvents = snapshot.docs.map(doc => ({
-      id: doc.id,
-      ...doc.data()
-    }));
-
     return NextResponse.json({
       success: true,
-      message: 'Events retrieved successfully',
+      message: 'Events retrieved (demo data)',
       data: {
-        count: currentEvents.length,
-        events: currentEvents
+        count: newEvents.length,
+        events: newEvents
       }
     });
 
@@ -148,8 +82,7 @@ export async function GET(request: NextRequest) {
     
     return NextResponse.json({
       success: false,
-      message: `Failed to fetch events: ${error instanceof Error ? error.message : 'Unknown error'}`,
-      error: process.env.NODE_ENV === 'development' ? error : undefined
+      message: `Error: ${error instanceof Error ? error.message : 'Unknown error'}`,
     }, { status: 500 });
   }
 }
